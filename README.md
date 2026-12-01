@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **Moved to [BiteFoundry/bitefoundry-kit](https://github.com/BiteFoundry/bitefoundry-kit)** (archived read-only to preserve historical Cargo.lock commit SHA reproducibility).
+
 # bitefoundry-serve
 
 Hardened loopback-first Axum (`0.8`) HTTP server security middleware shared across BiteFoundry applications.
